@@ -1,0 +1,177 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  font-family: "Barlow", sans-serif;
+}
+
+.lewa {
+  padding: 44px 81px;
+}
+.lewa .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.lewa .container nav {
+  gap: 15px;
+}
+.lewa .container nav .icons a {
+  text-decoration: none;
+}
+
+header {
+  width: 1280px;
+  height: 450px;
+  margin-left: 90px;
+  background-image: url("/images/Group 7.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+header .container1 {
+  padding: 137px 80px;
+}
+header .container1 h4 {
+  font-family: "Fraunces";
+  font-weight: 900;
+  font-size: 40px;
+  line-height: 48px;
+  letter-spacing: 0px;
+  margin-left: -1px;
+  margin-top: -8px;
+  color: #FEFCF7;
+}
+header .container1 p {
+  color: #FEFCF7;
+  font-family: "Barlow";
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+}
+
+section {
+  padding: 165px 168px;
+}
+section .container2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+section .container2 .cafe {
+  width: 445px;
+  height: 520px;
+}
+section .container2 .text h3 {
+  font-family: "Fraunces";
+  font-weight: 900;
+  font-size: 40px;
+  line-height: 48px;
+  letter-spacing: 0px;
+  color: #333d4b;
+}
+section .container2 .text p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  color: #333d4b;
+}
+
+.contact {
+  margin-left: 80px;
+  display: flex;
+  align-items: center;
+  background-color: #2c343e;
+  width: 1280px;
+  height: 474px;
+  border-radius: 10px;
+}
+.contact .container3 {
+  color: #fefcf7;
+  padding: 80px 85px;
+}
+.contact .container3 h4 {
+  font-family: "Fraunces";
+  font-weight: 900;
+  font-size: 40px;
+  line-height: 48px;
+  letter-spacing: 0px;
+  margin-left: -15px;
+  margin-top: -80px;
+}
+.contact .container3 p {
+  font-family: "Barlow";
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  margin-left: -10px;
+}
+.contact .bit {
+  width: 445px;
+  height: 474px;
+  margin-left: 70px;
+  position: relative;
+  top: -88px;
+}
+
+h4 {
+  margin-top: 198px;
+  margin-left: 165px;
+  font-family: "Fraunces";
+  font-weight: 900;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0px;
+  color: #83888f;
+}
+
+.cards {
+  padding: 165px 168px;
+  display: flex;
+  gap: 255px;
+}
+.cards .card {
+  margin-top: -72px;
+}
+.cards .card h3 {
+  font-family: "Fraunces";
+  font-weight: 900;
+  font-size: 32px;
+  line-height: 36px;
+  letter-spacing: 0px;
+  color: #333d4b;
+}
+.cards .card p {
+  font-family: "Barlow";
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 26px;
+  letter-spacing: 0px;
+  color: #333d4b;
+}
+
+footer {
+  padding: 80px 168px;
+  width: 1280px;
+  height: 100px;
+  background-color: #2c343e;
+  margin-left: 100px;
+}
+footer .container6 .logo1 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+footer .container6 .logo1 a {
+  text-decoration: none;
+  color: #83888F;
+}
+
+/*# sourceMappingURL=index.css.map */
